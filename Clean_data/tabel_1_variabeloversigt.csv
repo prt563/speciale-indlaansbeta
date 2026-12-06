@@ -1,0 +1,15 @@
+Variabel,Symbol,Beskrivelse,Kilde,Periode,N,Enhed,Anvendelse
+r_cd,r_t,"Nationalbankens rente på indskudsbeviser, ultimo",DN: DNRENTM,2003M01–2026M07,283,pct. p.a.,Forklarende variabel
+r_ecb,r_t^ECB,"ECB's indlånsfacilitetsrente, ultimo",ECB: FM.D.U2.EUR.4F.KR.DFR.LEV,2003M01–2026M07,283,pct. p.a.,Instrument / stød (LP)
+dep_hh_anf,"r_D,t^HH","Anfordringsindlån, husholdninger (S.1400), DKK",DN: DNRUIPI,2003M01–2026M07,283,pct. p.a.,Afhængig variabel
+dep_nfc_anf,"r_D,t^NFC","Anfordringsindlån, ikke-fin. selskaber (S.1100), DKK",DN: DNRUIPI,2003M01–2026M07,283,pct. p.a.,Afhængig variabel
+dep_hh_alt,"r_D,t^HH,i alt","Indlån i alt, husholdninger, DKK",DN: DNRUIPI,2003M01–2026M07,283,pct. p.a.,Robusthed
+dep_nfc_alt,"r_D,t^NFC,i alt","Indlån i alt, ikke-fin. selskaber, DKK",DN: DNRUIPI,2003M01–2026M07,283,pct. p.a.,Robusthed
+tid_ud_hh,"r_T,t^HH","Tidsindskud, udestående, husholdninger, DKK",DN: DNRUIPI,2003M01–2026M07,283,pct. p.a.,Robusthed
+tid_ud_nfc,"r_T,t^NFC","Tidsindskud, udestående, ikke-fin. selskaber, DKK",DN: DNRUIPI,2003M01–2026M07,283,pct. p.a.,Robusthed
+tid_ny_hh,"r_T,t^HH,ny","Tidsindskud, nye forretninger, husholdninger, DKK",DN: DNRNIPI,2003M01–2026M07,282,pct. p.a.,Robusthed
+tid_ny_nfc,"r_T,t^NFC,ny","Tidsindskud, nye forretninger, ikke-fin. selskaber, DKK",DN: DNRNIPI,2003M01–2026M07,274,pct. p.a.,Robusthed
+tid_ny3m_hh,"r_T,t^HH,ny3m","Nye tidsindskud ≤ 3 mdr., husholdninger, DKK",DN: DNRNIPI,2013M10–2026M07,151,pct. p.a.,Robusthed
+tid_ny3m_nfc,"r_T,t^NFC,ny3m","Nye tidsindskud ≤ 3 mdr., ikke-fin. selskaber, DKK",DN: DNRNIPI,2013M10–2026M07,139,pct. p.a.,Robusthed
+spread_hh,s_t^HH,"r_t − r_D,t^HH",Egen beregning,2003M01–2026M07,283,pct.point,Deskriptiv
+spread_nfc,s_t^NFC,"r_t − r_D,t^NFC",Egen beregning,2003M01–2026M07,283,pct.point,Deskriptiv
