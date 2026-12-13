@@ -1,0 +1,15 @@
+Variabel,Symbol,Beskrivelse,Kilde,Periode,N,Anvendelse
+r_cd,r^P_t,"Nationalbankens rente på indskudsbeviser, ultimo","DN, DNRENTM",2003M01-2026M07,283,Forklarende variabel
+r_ecb,r^ECB_t,"ECBs indlånsfacilitetsrente, ultimo",ECB Data Portal,2003M01-2026M07,283,Instrument (LP-IV)
+dep_hh_anf,"r^D_t,HH","Anfordringsindlån, husholdninger (S.1400)","DN, DNRUIPI",2003M01-2026M07,283,Afhængig variabel
+dep_nfc_anf,"r^D_t,NFC","Anfordringsindlån, ikke-fin. selskaber (S.1100)","DN, DNRUIPI",2003M01-2026M07,283,Afhængig variabel
+dep_hh_alt,"r^D,alle_t,HH","Indlån i alt, husholdninger","DN, DNRUIPI",2003M01-2026M07,283,Robusthed
+dep_nfc_alt,"r^D,alle_t,NFC","Indlån i alt, ikke-fin. selskaber","DN, DNRUIPI",2003M01-2026M07,283,Robusthed
+tid_ud_hh,"r^T_t,HH","Tidsindskud, udestående, husholdninger","DN, DNRUIPI",2003M01-2026M07,283,Mekanismetjek
+tid_ud_nfc,"r^T_t,NFC","Tidsindskud, udestående, ikke-fin. selskaber","DN, DNRUIPI",2003M01-2026M07,283,Mekanismetjek
+tid_ny_hh,"r^T,ny_t,HH","Tidsindskud, nye forretninger, husholdninger","DN, DNRNIPI",2003M01-2026M07,282,Mekanismetjek
+tid_ny_nfc,"r^T,ny_t,NFC","Tidsindskud, nye forretninger, ikke-fin. selskaber","DN, DNRNIPI",2003M01-2026M07,274,Mekanismetjek
+tid_ny3m_hh,"r^T,ny3m_t,HH","Nye tidsindskud <= 3 mdr., husholdninger","DN, DNRNIPI",2013M10-2026M07,151,Robusthed (mekanisme)
+tid_ny3m_nfc,"r^T,ny3m_t,NFC","Nye tidsindskud <= 3 mdr., ikke-fin. selskaber","DN, DNRNIPI",2013M10-2026M07,139,Robusthed (mekanisme)
+spread_hh,"s_t,HH","r^P_t - r^D_t,HH",Egen beregning,2003M01-2026M07,283,Deskriptiv
+spread_nfc,"s_t,NFC","r^P_t - r^D_t,NFC",Egen beregning,2003M01-2026M07,283,Deskriptiv
