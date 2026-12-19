@@ -1,4 +1,4 @@
-,,Før brud (2003-13),Lav/negativ rente,Rentestigning,Høj rente/lempelse
+,,Historisk (2003-13),Lav/negativ rente,Rentestigning,Høj rente/lempelse
 r_cd,min,-0.2,-0.75,-0.1,1.6
 r_cd,max,5.5,0.05,3.6,3.6
 dep_hh_anf,min,0.803,-0.229,-0.217,0.371
