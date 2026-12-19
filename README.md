@@ -4,8 +4,7 @@ Notebooken `FINAL_Speciale_koder.ipynb` indeholder al databehandling og estimati
 
 ## Sådan køres notebooken
 
-Notebooken, mappen `Data` og mappen `Data til kontrafaktisk analyse` skal ligge i samme mappe. Stierne i notebooken er relative, så der skal ikke rettes noget, før den køres. Kør alle celler fra toppen (Run All). Det tager et par minutter.
-
+Notebooken, mappen `Data` og mappen `Data til kontrafaktisk analyse` skal ligge i samme mappe. Stierne i notebooken er relative, så der skal ikke rettes noget, før den køres. Kør alle celler fra toppen (Run All).
 ```
 FINAL_Speciale_koder.ipynb
 README.md
@@ -77,7 +76,8 @@ Datokolonnen i EA-MPD er blandet: datoer og tekst som "14/12/2023" (dag først).
 | Tal | Kilde | Afsnit i notebooken |
 |---|---|---|
 | 1-måneds og 3-måneds DKK-swaprente ultimo 2024 og i 2025-2027 (grundscenariet og det ugunstige scenarie) | ESRB (2025), makrofinansielt scenarie til EBA's stresstest 2025 | 7.2 |
-| Bankernes anfordringsindlån ultimo 2024 (891,6, 145,5 og 99,1 mia. kr.) | Danske Bank (note G20(b)), Jyske Bank (note 33) og Nykredit (note 37), årsrapporter | 7.2 |
+| Bankernes anfordringsindlån ultimo 2024 (891,6, 145,5 og 99,1 mia. kr.) | Danske Bank (Fact Book Q4 2024, tabel 1.7.5), Jyske Bank (årsrapport, note 33) og Nykredit (årsrapport, note 37) | 7.2 |
+| Dansk andel af Danske Banks indlån (57,6 pct.) | Danske Bank, Fact Book Q4 2024, tabel 1.7.2 og 2.2.2 | 7.2 |
 | Danske Banks gennemsnitlige genprisningsløbetid for indlån uden fast løbetid (1,95 år) | Danske Bank, Risk Management 2024 (EU IRRBBA) | 8 |
 | Kurs 7,46 kr. pr. euro | Omregning af EBA's tal | 7.2 |
 
